@@ -1,31 +1,36 @@
-# SQLMap-Wrapper
-# Advanced SQL Injection Toolkit (SQLMap Wrapper) 🧪
+🧠 Advanced SQLMap Toolkit (Wrapper Script)
 
-## 🔥 Overview
-This tool is a Bash-based automation wrapper for SQLMap designed to simplify SQL injection testing. It automates vulnerability detection, database enumeration, table scanning, and data extraction workflows.
+This project is an automated SQL injection testing and database enumeration toolkit built on top of sqlmap. It streamlines vulnerability scanning, database discovery, and structured data extraction into a single interactive Bash script.
 
----
+🚀 Features
+⚡ Automated SQL injection detection using sqlmap
+🗄️ Database enumeration (lists all available DBs)
+📊 Table discovery and filtering (focus on user-related tables)
+🔐 Column analysis (detects password/hash-related fields)
+📥 Automated data dumping for sensitive columns
+🧾 Saves extracted results into organized files
+🎨 Colored terminal UI for better readability
+📂 Auto-creates output directory for scan results
+🧪 Uses advanced sqlmap options (tamper, risk, level, retries)
+⚙️ Workflow
+User inputs target URL via nano
+Script checks for SQL injection vulnerability
+If vulnerable:
+Extracts databases
+Lists tables
+Identifies user-related tables
+Finds username/password columns
+Dumps data automatically
+Saves results in:
+sqlmap_results/
+extracted_hashes.txt
+📁 Output Structure
+sqlmap_results/ → full sqlmap logs and scan data
+extracted_hashes.txt → extracted credentials/hashes
+🛠️ Requirements
+bash
+sqlmap
+Linux environment (Kali recommended)
+⚠️ Disclaimer
 
-## ⚙️ Features
-- Automated SQL injection detection
-- Database enumeration
-- Table and column discovery
-- User/password column detection
-- Dump data extraction
-- Organized output storage
-- Random user-agent + tamper techniques support
-
----
-
-## 🧰 Requirements
-- sqlmap installed
-- Bash (Linux / Kali)
-- Internet connection
-- Target URL for testing (with parameters)
-
----
-
-## 🚀 Usage
-
-```bash
-bash sqlmap.sh
+This tool is intended only for educational and authorized security testing purposes. Unauthorized use against systems you do not own is illegal.
