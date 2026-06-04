@@ -41,3 +41,14 @@ git clone https://github.com/whoami136/SQLMap-Wrapper.git
 cd SQLMap-Wrapper
 bash sqlmap.sh
 ```
+## Requirements
+
+- Kali Linux / Linux
+- SQLMap
+
+Install:
+
+```bash
+sudo apt update
+sudo apt install sqlmap -y
+```
