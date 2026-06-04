@@ -34,3 +34,10 @@ Linux environment (Kali recommended)
 ⚠️ Disclaimer
 
 This tool is intended only for educational and authorized security testing purposes. Unauthorized use against systems you do not own is illegal.
+## Installation
+
+```bash
+git clone https://github.com/whoami136/SQLMap-Wrapper.git
+cd SQLMap-Wrapper
+bash sqlmap.sh
+```
